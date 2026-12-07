@@ -1,7 +1,5 @@
-# Project log
+# **Project log**
 
-## Decision on connectors
+## **Finishing first build (2026/11/22)**
 
-- Stepper motors: GX16-4
-- Servo motors: GX12-3
-- Power connectors: Anderson SB50
+<!-- Write about next build here -->
